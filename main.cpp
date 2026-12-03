@@ -58,10 +58,24 @@ void sort_small() {
     (void)values[0];
 }
 
+void sum_odds() {
+    int acc = 0;
+    for (int i = 1; i <= 10; ++i) {
+        if (i % 2 != 0) acc += i;
+    }
+    (void)acc;
+}
+
+void count_down() {
+    int acc = 0;
+    for (int i = 8; i > 0; --i) acc += i;
+    (void)acc;
+}
+
 extern "C" int eager_compass();
-extern "C" void cedar_fjord();
-extern "C" void verdant_fjord();
-extern "C" void brisk_spruce();
+extern "C" void cedar_compass();
+extern "C" void lunar_boulder();
+extern "C" void misty_crescent();
 
 int main() {
     count_spaces();
@@ -70,8 +84,10 @@ int main() {
     count_vowels();
     least_multiple();
     sort_small();
-    cedar_fjord();
-    verdant_fjord();
-    brisk_spruce();
+    sum_odds();
+    count_down();
+    cedar_compass();
+    lunar_boulder();
+    misty_crescent();
     return eager_compass();
 }
